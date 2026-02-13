@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+sfxAgent/
+venv/
+ENV/
+env/
+
+# Generated audio files
+generated_sfx/
+*.wav
+*.mp3
+*.flac
+
+# Credentials and secrets
+credentials/
+*.json
+.env
+.envrc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache and weights
+models/*
+!models/README.md
+!models/.gitkeep
+.cache/
+audiocraft_cache/
